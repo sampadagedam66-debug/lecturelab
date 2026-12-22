@@ -1,6 +1,6 @@
 AI-powered YouTube lecture summarizer that transforms videos into notes, flashcards, and quizzes.
 
-Features
+Features:
 Paste a YouTube lecture link
 Get summarized notes
 Generate flashcards for revision
