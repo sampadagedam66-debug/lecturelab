@@ -2,7 +2,6 @@ AI-powered YouTube lecture summarizer that transforms videos into notes, flashca
 
 Features:
 Paste a YouTube lecture link
-Get summarized notes
 Generate flashcards for revision
 Take quizzes to test your understanding
 How It Works
